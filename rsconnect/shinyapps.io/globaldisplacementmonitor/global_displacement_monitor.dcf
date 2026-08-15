@@ -1,0 +1,10 @@
+name: global_displacement_monitor
+title:
+username: globaldisplacementmonitor
+account: globaldisplacementmonitor
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 17661222
+bundleId: 12410842
+url: https://arnabshikder.shinyapps.io/global_displacement_monitor/
+version: 1
